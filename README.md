@@ -5,6 +5,8 @@ or sore. Do not use it to control anything where a missed or false click can cau
 
 # emg-muscle-switch
 
+[![ci](https://github.com/andrew-myers-collab/emg-muscle-switch/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/emg-muscle-switch/actions/workflows/ci.yml)
+
 ## Problem
 Some people cannot press a button but can tense one muscle a little. Commercial EMG switches cost a lot.
 `emgswitch` turns a surface EMG signal into one keyboard key press (the spacebar). It filters the signal,
