@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+demo-out/
+out.json
+.idea/
+.vscode/
