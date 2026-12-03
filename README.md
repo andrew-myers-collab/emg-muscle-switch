@@ -134,11 +134,12 @@ It uses `analogbufio` at 1000 Hz in buffers of 50 samples and the core `usb_hid`
 - `OVERRUN` prints when a 50-sample buffer comes more than 10 % late. Samples between buffers are lost.
 
 ## Related standards
-IEC 60601-1 (medical electrical equipment, basic safety; edition from memory, 2005+A1:2012+A2:2020)
+IEC 60601-1 (medical electrical equipment, basic safety; edition 3.2, 2005+AMD1:2012+AMD2:2020; edition confirmed 2026-12-03)
 covers patient isolation and leakage current. This design claims none of it. Other references:
 W3C Audio EQ Cookbook (2021 Note, after R. Bristow-Johnson) for the biquads; Merletti, ISEK 1999,
 "Standards for Reporting EMG Data"; SENIAM (Hermens et al., 2000) for a 10-20 Hz high-pass;
-USB HID Usage Tables for the spacebar code 0x2C (from memory).
+USB HID Usage Tables for the spacebar code 0x2C (confirmed 2026-12-03 against public copies of the
+usage table and the Adafruit keycode list; not read in the USB-IF document itself).
 
 ## Human verification status
 Nothing here has run on hardware or on a person. Open items:
